@@ -4,6 +4,30 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veronica Muriithi — Virtual Assistant</title>
+<meta name="description" content="Veronica Muriithi is a General Virtual Assistant offering email management, calendar management, data organization and administrative support for busy founders and teams.">
+<meta name="author" content="Veronica Muriithi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5E6E45">
+<!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veronica Muriithi — General Virtual Assistant">
+<meta property="og:description" content="Veronica Muriithi is a General Virtual Assistant offering email management, calendar management, data organization and administrative support for busy founders and teams.">
+<meta property="og:site_name" content="Veronica Muriithi">
+<!-- After deploying, add these two lines with your real address (image must be a full URL, about 1200x630):
+<meta property="og:url" content="https://YOUR-SITE-ADDRESS/">
+<meta property="og:image" content="https://YOUR-SITE-ADDRESS/assets/share-preview.jpg">
+<link rel="canonical" href="https://YOUR-SITE-ADDRESS/">
+-->
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Veronica Muriithi — General Virtual Assistant">
+<meta name="twitter:description" content="Veronica Muriithi is a General Virtual Assistant offering email management, calendar management, data organization and administrative support for busy founders and teams.">
+<!-- Favicon: "VM" mark -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%235E6E45'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='30' text-anchor='middle' fill='%23F5F1E6'%3EVM%3C/text%3E%3C/svg%3E">
+<!-- Structured data for search engines -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Veronica Muriithi","jobTitle":"General Virtual Assistant","email":"mailto:vmuriithi.ke@gmail.com","description":"Veronica Muriithi is a General Virtual Assistant offering email management, calendar management, data organization and administrative support for busy founders and teams.","knowsAbout":["Email Management","Calendar Management","Data Organization","Administrative Support"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -33,7 +57,7 @@
     font-size:16px;
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
+    overflow-x:clip;
     max-width:100vw;
   }
   img{ max-width:100%; }
@@ -74,21 +98,23 @@
   /* ============ LAYOUT: sidebar tab index + main ============ */
   .app{
     display:flex;
-    align-items:flex-start;
+    flex-direction:column;
+    align-items:stretch;
   }
 
   .tabrail{
     position:sticky;
     top:0;
-    height:100vh;
-    width:96px;
-    flex:0 0 96px;
+    width:100%;
+    flex:0 0 auto;
     background:var(--paper-dim);
-    border-right:1px solid var(--line-strong);
+    border-bottom:1px solid var(--line-strong);
     display:flex;
-    flex-direction:column;
+    flex-direction:row;
     align-items:center;
-    padding:28px 0;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:14px 24px;
     gap:6px;
     z-index:50;
   }
@@ -99,23 +125,17 @@
     font-weight:600;
     font-size:1.5rem;
     color:var(--moss-dark);
-    margin-bottom:22px;
-    writing-mode:vertical-rl;
-    text-orientation:mixed;
-    transform:rotate(180deg);
+    margin-right:22px;
   }
 
   .tab-btn{
     all:unset;
     cursor:pointer;
-    writing-mode:vertical-rl;
-    text-orientation:mixed;
-    transform:rotate(180deg);
     font-family:'IBM Plex Mono', monospace;
     font-size:0.7rem;
     letter-spacing:0.08em;
     color:var(--ink-soft);
-    padding:14px 8px;
+    padding:8px 14px;
     border-radius:var(--radius-tab);
     display:flex;
     align-items:center;
@@ -143,6 +163,8 @@
   .section-head{
     display:flex;
     align-items:baseline;
+    justify-content:center;
+    text-align:center;
     gap:16px;
     margin-bottom:44px;
   }
@@ -155,17 +177,18 @@
     border-radius:20px;
     white-space:nowrap;
   }
-  .section-head h2{
-    font-size:2.1rem;
-    font-style:italic;
-    color:var(--ink);
-  }
+  .section-head::before,
   .section-head::after{
     content:"";
     flex:1;
     height:1px;
     background:var(--line-strong);
     align-self:center;
+  }
+  .section-head h2{
+    font-size:2.1rem;
+    font-style:italic;
+    color:var(--ink);
   }
 
   /* ============ HERO ============ */
@@ -312,14 +335,6 @@
     color:var(--moss-dark);
     font-family:'IBM Plex Mono', monospace;
     font-size:0.72rem;
-  }
-  .photo-pin .tapes{
-    position:absolute;
-    top:-14px; left:50%;
-    transform:translateX(-50%) rotate(-3deg);
-    width:74px; height:26px;
-    background:rgba(150,80,59,0.35);
-    border:1px solid rgba(150,80,59,0.5);
   }
   .about-copy p{
     margin:0 0 18px;
@@ -823,25 +838,25 @@
 <body>
 
 <div class="mobile-tabs" id="mobileTabs">
-  <button data-target="home" class="active">01 Home</button>
-  <button data-target="about">02 About</button>
-  <button data-target="services">03 Services</button>
-  <button data-target="tools">04 Tools</button>
-  <button data-target="skills">05 Skills</button>
-  <button data-target="work">06 Work</button>
-  <button data-target="contact">07 Contact</button>
+  <button data-target="home" class="active">Home</button>
+  <button data-target="about">About</button>
+  <button data-target="services">Services</button>
+  <button data-target="tools">Tools</button>
+  <button data-target="skills">Skills</button>
+  <button data-target="work">Work</button>
+  <button data-target="contact">Contact</button>
 </div>
 
 <div class="app">
   <nav class="tabrail" id="tabrail" aria-label="Section index">
     <span class="mark">VM</span>
-    <button class="tab-btn active" data-target="home"><span class="n">01</span> Home</button>
-    <button class="tab-btn" data-target="about"><span class="n">02</span> About</button>
-    <button class="tab-btn" data-target="services"><span class="n">03</span> Services</button>
-    <button class="tab-btn" data-target="tools"><span class="n">04</span> Tools</button>
-    <button class="tab-btn" data-target="skills"><span class="n">05</span> Skills</button>
-    <button class="tab-btn" data-target="work"><span class="n">06</span> Work</button>
-    <button class="tab-btn" data-target="contact"><span class="n">07</span> Contact</button>
+    <button class="tab-btn active" data-target="home">Home</button>
+    <button class="tab-btn" data-target="about">About</button>
+    <button class="tab-btn" data-target="services">Services</button>
+    <button class="tab-btn" data-target="tools">Tools</button>
+    <button class="tab-btn" data-target="skills">Skills</button>
+    <button class="tab-btn" data-target="work">Work</button>
+    <button class="tab-btn" data-target="contact">Contact</button>
   </nav>
 
   <main>
@@ -873,12 +888,10 @@
     <!-- ABOUT -->
     <section id="about" class="wrap">
       <div class="section-head">
-        <span class="tag">02 — About</span>
         <h2>About me</h2>
       </div>
       <div class="about-grid">
         <div class="photo-pin">
-          <div class="tapes"></div>
           <div class="frame"><img src="/assets/pexels-sitted2.jpg" alt="Veronica Muriithi"></div>
         </div>
         <div class="about-copy">
@@ -893,7 +906,6 @@
     <!-- SERVICES -->
     <section id="services" class="wrap">
       <div class="section-head">
-        <span class="tag">03 — Services</span>
         <h2>What I can take off your plate</h2>
       </div>
       <div class="service-grid">
@@ -933,7 +945,6 @@
     <!-- TOOLS -->
     <section id="tools" class="wrap">
       <div class="section-head">
-        <span class="tag">04 — Tools</span>
         <h2>Tools &amp; software</h2>
       </div>
       <div class="tools-grid">
@@ -961,6 +972,7 @@
             <span class="stamp"><span class="seal" style="background:#A17F2D">Ch</span>ChatGPT</span>
             <span class="stamp"><span class="seal" style="background:#A17F2D">Ge</span>Gemini</span>
             <span class="stamp"><span class="seal" style="background:#A17F2D">Co</span>Copilot</span>
+            <span class="stamp"><span class="seal" style="background:#A17F2D">Cl</span>Claude</span>
           </div>
         </div>
         <div class="tool-group">
@@ -969,6 +981,8 @@
             <span class="stamp"><span class="seal" style="background:#96503B">Z</span>Zoom</span>
             <span class="stamp"><span class="seal" style="background:#96503B">M</span>Google Meet</span>
             <span class="stamp"><span class="seal" style="background:#96503B">Wa</span>WhatsApp</span>
+            <span class="stamp"><span class="seal" style="background:#96503B">Sl</span>Slack</span>
+            <span class="stamp"><span class="seal" style="background:#96503B">Te</span>Microsoft Teams</span>
           </div>
         </div>
         <div class="tool-group">
@@ -979,11 +993,13 @@
           </div>
         </div>
         <div class="tool-group">
-          <h4>Project Management</h4>
+          <h4>Project Management &amp; CRM</h4>
           <div class="stamp-row">
             <span class="stamp"><span class="seal" style="background:#2F7A6B">N</span>Notion</span>
-            <span class="stamp"><span class="seal" style="background:#2F7A6B">T</span>Trello</span>
-            <span class="stamp"><span class="seal" style="background:#2F7A6B">A</span>Asana</span>
+            <span class="stamp"><span class="seal" style="background:#2F7A6B">J</span>Jira</span>
+            <span class="stamp"><span class="seal" style="background:#2F7A6B">Sf</span>Salesforce</span>
+            <span class="stamp"><span class="seal" style="background:#2F7A6B">Zd</span>Zendesk</span>
+            <span class="stamp"><span class="seal" style="background:#2F7A6B">Sp</span>SharePoint</span>
           </div>
         </div>
       </div>
@@ -993,7 +1009,6 @@
     <!-- SKILLS -->
     <section id="skills" class="wrap">
       <div class="section-head">
-        <span class="tag">05 — Skills</span>
         <h2>Skills at a glance</h2>
       </div>
       <div class="skills-grid">
@@ -1020,7 +1035,13 @@
             <li><span class="check"></span>Canva</li>
             <li><span class="check"></span>ChatGPT</li>
             <li><span class="check"></span>Google Gemini</li>
-            <li><span class="check"></span>Trello</li>
+            <li><span class="check"></span>Jira</li>
+            <li><span class="check"></span>Salesforce</li>
+            <li><span class="check"></span>Zendesk</li>
+            <li><span class="check"></span>SharePoint</li>
+            <li><span class="check"></span>Slack</li>
+            <li><span class="check"></span>Claude</li>
+            <li><span class="check"></span>Microsoft Teams</li>
             <li><span class="check"></span>Zoom</li>
             <li><span class="check"></span>Google Meet</li>
           </ul>
@@ -1043,7 +1064,6 @@
     <!-- WORK / CASE STUDIES -->
     <section id="work" class="wrap">
       <div class="section-head">
-        <span class="tag">06 — Work</span>
         <h2>Practice projects</h2>
       </div>
 
